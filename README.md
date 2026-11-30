@@ -1,7 +1,8 @@
 # 🛒 Classificador de Sentimentos para E-commerce
 
-Classificador que lê reviews de clientes em português e
-avalia se a review é positiva, negativa ou neutra
+
+O projeto se trata de um classificador que lê reviews de clientes em português e então avalia se a review é classificada como "Positiva",
+"Negativa" ou "Neutra"
 
 # Sobre o Problema
 
@@ -12,8 +13,10 @@ classifica automaticamente o sentimento de reviws escritas em texto
 # Objetivo
 Classificar automaticamente o sentimento de reviews de e-commerce em português.
 
-## 📊 Dados
-- **Fonte:** dataset de reviews da Olist (Brazilian E-Commerce)
+## 📊 Base de Dados
+
+A fonte de dados é o conjunto [Olist Brazilian E-Commerce — End-to-End EDA & Hypo](https://www.kaggle.com/code/mesutkaragz/olist-brazilian-e-commerce-end-to-end-eda-hypo/)
+
 - **Principais colunas:** `review_score` (nota de 1 a 5), `review_comment_title`,
   `review_comment_message`
 - **Como as notas viram sentimento:**
@@ -32,6 +35,7 @@ Classificar automaticamente o sentimento de reviews de e-commerce em português.
         └── 03_avaliacao.ipynb
     │   
     ├── data/documents/     
+    ├── data/raw/     
     ├── requirements.txt
     └── README.md
 
@@ -45,4 +49,4 @@ Classificar automaticamente o sentimento de reviews de e-commerce em português.
 
 
 ## 🛠️ Tecnologias
-Python, pandas, numpy, matplotlib, seaborn
+Python, pandas, numpy, steamlit, matplotlib, seaborn
